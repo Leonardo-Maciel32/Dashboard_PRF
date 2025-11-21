@@ -1,0 +1,7 @@
+# Adicionar pasta configuracao ao .gitignore para não versionar credenciais
+configuracao/config.py
+*.pyc
+__pycache__/
+.env
+.venv/
+venv/

@@ -1,0 +1,2 @@
+# Placeholder para a imagem da PRF
+# A imagem será referenciada via base64 ou URL no CSS
